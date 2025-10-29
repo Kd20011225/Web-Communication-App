@@ -1,0 +1,228 @@
+@media (min-width:1024px){
+    #app-view { 
+        width: 80%;
+        margin:auto;
+    }
+}
+
+@media (max-width: 1023px) and (min-width:768px) {
+    #app-view { 
+        width: 90%;
+        margin:auto;
+    }
+}
+
+@media (max-width: 767px){
+    #app-view { 
+        width: 100%;
+    }
+}
+
+body {
+    padding:0px;
+}
+#app-menu{
+    border-style: solid;
+    background-color: rgb(50, 69, 196);
+}
+
+#app-menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu-item a {
+    display: flex;
+    align-items: center;
+    width:100%;
+    justify-content: center;
+    padding: 8px;
+}
+
+li.menu-item {
+    display: flex;
+    align-items:center;
+    width:50%;
+    justify-content: center;
+    padding:0px;
+}
+
+li {
+    display: flex;
+    align-items:center;
+}
+
+#chat, #pro {
+    filter: invert(100%);
+}
+
+img {
+    width: 40px;
+    height: 40px;
+}
+
+ul#app-menu {
+    display: flex;
+    justify-content:space-around;
+    /* padding-bottom: 4px; */
+    padding-inline-start: 0px;
+    margin:0px;
+    /* padding-top: 4px; */
+}
+
+ul#app-menu li:hover a {
+    /* background-color: rgb(133,145,218); */
+    color: rgb(255,255,145);
+}
+
+ul#app-menu li:hover {
+    background-color: rgb(133,145,218);
+    color:rgb(255,255,145);
+}
+
+a{
+    color: black;
+    text-decoration: none;
+}
+
+.room-list li a {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    padding: 8px;
+}
+
+ul.room-list {
+    margin-top:0px;
+    border-style: solid;
+    list-style: none;
+    padding-inline-start: 0px;
+    padding-bottom: 390px;
+    margin-bottom: 0px;
+}
+
+.room-list li:hover {
+    background-color: lightblue;
+}
+
+#page-view {
+    padding-top: 0px;
+}
+
+hr {
+    padding:0px;
+    margin:0px;
+}
+
+div.page-control {
+    border-style: solid;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(50, 69, 196);
+    
+}
+
+.text {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.create {
+    margin-top:5px;
+    margin-bottom:5px;
+}
+
+.content {
+    border-style: solid;
+}
+
+h4 {
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.message {
+    border-style: solid;
+    border-radius: 10px;
+    padding: 10px;
+    margin-left: 5px;
+    margin-right: 50px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: white;
+    color: black;
+}
+
+.my-message.message{
+    margin-left: 50px;
+    margin-right: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: rgb(92,109,214);
+    color: white;
+}
+
+/* div.page-control .TA {
+    height: 30px;
+    width: 1200px;
+    margin: 3px;
+} */
+
+.send {
+    height: 38px;
+    margin-top:2px;
+    width: 100px;
+}
+
+.form-field {
+    display: flex;
+    border-style: solid;
+    padding-left: 10px;
+    padding-top:15px;
+    padding-bottom:15px;
+    align-items: center;
+}
+
+label {
+    margin: 5px;
+    margin-right: 50px;
+    font-size: 20px;
+}
+
+.fill1 {
+    margin-left:20px;
+    width: 500px;
+    height: 30px;
+}
+
+.fill2 {
+    margin-left:24px;
+    width: 500px;
+    height: 30px;
+}
+
+.fill3 {
+    margin-left:48px;
+    width: 500px;
+    height: 300px;
+}
+
+#special {
+    margin-right: 30px;
+}
+
+#profile {
+    margin-right: 20px;
+}
+
+.save {
+    width: 100px;
+    height:40px;
+}
+
+.message-list {
+    height: 400px;
+    display: block;
+    overflow: auto;
+}
